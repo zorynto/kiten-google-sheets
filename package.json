@@ -1,0 +1,22 @@
+{
+  "name": "@zorynto/kiten-google-sheets",
+  "version": "0.1.0",
+  "description": "Google スプレッドシートの住所列を Zorynto Kiten API で分解・検証・座標化・2指紋出力する Apps Script",
+  "license": "MIT",
+  "author": "Zorynto",
+  "homepage": "https://zorynto.com/addons/sheets",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zorynto/kiten-google-sheets.git"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-strip-types --no-warnings --test \"test/*.test.ts\"",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "check": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
